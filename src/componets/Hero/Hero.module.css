@@ -1,0 +1,126 @@
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  background: url("/workline-hero.jpg") center / cover no-repeat;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 14, 18, 0.85) 0%,
+      rgba(12, 14, 18, 0.6) 35%,
+      rgba(12, 14, 18, 0.25) 55%,
+      rgba(12, 14, 18, 0.05) 70%,
+      transparent 100%
+    );
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  width: min(1200px, 92%);
+  margin: 0 auto;
+}
+
+.content {
+  max-width: 620px;
+  color: white;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255, 159, 26, 0.2);
+  color: #ff9f1a;
+  font-weight: 700;
+  font-size: 0.75rem;
+  margin-bottom: 18px;
+}
+
+.title {
+  font-size: clamp(2.6rem, 4vw, 3.6rem);
+  line-height: 1.15;
+  margin: 0 0 18px;
+}
+
+.title span {
+  color: #ff9f1a;
+}
+
+.sub {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 30px;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.primary {
+  background: linear-gradient(135deg, #ff9f1a, #ff7a00);
+  color: #0c0e12;
+  padding: 13px 26px;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 14px 34px rgba(255, 140, 0, 0.45);
+}
+
+.secondary {
+  padding: 13px 26px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.stats {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.stats strong {
+  font-size: 1.2rem;
+}
+
+.stats span {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 80vh;
+  }
+
+  .overlay {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(12, 14, 18, 0.85) 0%,
+        rgba(12, 14, 18, 0.65) 55%,
+        rgba(12, 14, 18, 0.35) 100%
+      );
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .stats {
+    gap: 18px;
+  }
+}
